@@ -7,11 +7,7 @@
 <h2>Избранные проекты</h2>
 
 <p align="center">
-<a href="https://omneuro.ru/"><img width="48%" src="assets/omneuro-hd.webp" alt="OMNEURO — Чаты, изображения, видео и презентации с ИИ."></a> &nbsp; <a href="https://amibeauty.ru/"><img width="48%" src="assets/amibeauty-hd.webp" alt="AmiBeauty — Оптовые закупки косметики с интеграцией 1С."></a>
-</p>
-
-<p align="center">
-<a href="https://store.steampowered.com/app/5638970/RIBS/"><img width="48%" src="assets/ribs-hd.webp" alt="RIBS — Покер, дурак и дуэли на костях в старой лесопилке."></a> &nbsp; <a href="https://assetstorage.ru/"><img width="48%" src="assets/assetstorage-hd.webp" alt="AssetStorage — Библиотека ассетов для Unity и Unreal Engine."></a></p>
+<a href="https://omneuro.ru/"><img width="23%" src="assets/omneuro-hd.webp" alt="OMNEURO — Чаты, изображения, видео и презентации с ИИ."></a> &nbsp; <a href="https://amibeauty.ru/"><img width="23%" src="assets/amibeauty-hd.webp" alt="AmiBeauty — Оптовые закупки косметики с интеграцией 1С."></a> &nbsp; <a href="https://store.steampowered.com/app/5638970/RIBS/"><img width="23%" src="assets/ribs-hd.webp" alt="RIBS — Покер, дурак и дуэли на костях в старой лесопилке."></a> &nbsp; <a href="https://assetstorage.ru/"><img width="23%" src="assets/assetstorage-hd.webp" alt="AssetStorage — Библиотека ассетов для Unity и Unreal Engine."></a></p>
 
 <h2>Технологии</h2>
 
